@@ -1,5 +1,5 @@
 Welcome to the be17-fin-LinkVerse-UniBooker-BE wiki!
-a<img width="1758" height="303" alt="Group 144" src="https://github.com/user-attachments/assets/bb4b0055-a3d4-415c-8855-b1114ed4276b" />
+a<img width="1758" alt="Group 144" src="https://github.com/user-attachments/assets/bb4b0055-a3d4-415c-8855-b1114ed4276b" />
 <br>
 
 ## 📘 프로젝트 소개
